@@ -22,7 +22,8 @@
         (prompt))))
 
 (defun game ()
+  "Run the actual game"
   (if (string= (prompt)
                (coin-toss))
-      (format nil "You win! ~%")
-      (format nil "You loose!")))
+      (format t "You win! ~%")
+      (format t "You loose! ~%")))
